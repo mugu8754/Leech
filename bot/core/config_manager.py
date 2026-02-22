@@ -10,7 +10,7 @@ class Config:
     AUTHORIZED_CHATS = ""
     BASE_URL = ""
     BASE_URL_PORT = 80
-    BOT_TOKEN = ""
+    BOT_TOKEN = "8569377749:AAGXfiC-V71up_ypOHZ6u5C_vALIY-wud1I"
     CMD_SUFFIX = ""
     DATABASE_URL = ""
     DEFAULT_UPLOAD = "rc"
@@ -53,8 +53,8 @@ class Config:
     STOP_DUPLICATE = False
     STREAMWISH_API = ""
     SUDO_USERS = ""
-    TELEGRAM_API = 0
-    TELEGRAM_HASH = ""
+    TELEGRAM_API = 36808018
+    TELEGRAM_HASH = "578aa42ca16021662743bfb0c7efa0af"
     THUMBNAIL_LAYOUT = ""
     TORRENT_TIMEOUT = 0
     UPLOAD_PATHS = {}
